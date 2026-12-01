@@ -208,7 +208,7 @@ function initBlogBrochurePopup() {
     '/projects/kns-sampada/': '8d599447-ffa5-4e12-8e10-69d41bfe0e2a',
     '/projects/orchid-salisbury/': 'ad01464c-7fb7-49dd-af0e-bbde628b71a6',
     '/projects/park-cubix/': '18f2ff46-8221-476c-85a0-dda60a13f358',
-    '/projects/purva-codename-skye/': 'f6cde344-a193-40a8-8b47-b66f24d55f9f',
+    '/projects/purva-horizon/': 'f6cde344-a193-40a8-8b47-b66f24d55f9f',
     '/projects/purva-hallmark/': 'cd498e23-5c73-459c-bc6f-2e31a790d89f',
     '/projects/sattva-aeropolis/': 'a41ede52-e0aa-4c13-aa7f-cfd3676bb911',
     '/projects/sattva-forest-ridge/': 'a832d04e-8138-4d22-808c-d504c22f02f6',

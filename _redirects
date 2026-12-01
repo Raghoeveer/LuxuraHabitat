@@ -80,3 +80,10 @@
 # Images stay under /images/projects/sattva-thippapura/ and are unaffected.
 /projects/sattva-thippapura                                   /projects/sattva-ekatra/                                         301
 /projects/sattva-thippapura/*                                 /projects/sattva-ekatra/                                         301
+
+# Purva Codename Skye is Purva Horizon (same project, user-confirmed 2026-12-01).
+# The project page moved to the official brand-name URL; the old URL redirects
+# so its search equity carries over. Images stay under
+# /images/projects/purva-codename-skye/ and blog slugs are unchanged.
+/projects/purva-codename-skye                                 /projects/purva-horizon/                                         301
+/projects/purva-codename-skye/*                               /projects/purva-horizon/                                         301
